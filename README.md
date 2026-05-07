@@ -1,6 +1,7 @@
 # 🚀 Sistema OS - Controle e Gerenciamento de Ordem de Serviço e Clientes
 
 Este é um sistema desktop para gerenciamento de Ordens de Serviço (OS) e controle de clientes, desenvolvido com foco na automação/inovação de processos e integridade de dados.
+Ele foi criado seguindo as orientações do Professor José de Assis, através de suas aulas no Youtube: https://youtu.be/rB66EC0VXTA?si=ZeYmdKcg6StNe51k
 
 ## 📋 Sobre o Projeto
 O sistema foi desenvolvido para substituir um fluxo de trabalho arcaico em uma empresa de comunicação visual. Anteriormente, o controle de OS e cadastros era realizado manualmente em blocos de notas de papel, o que gerava perda de informações e dificuldade na consulta de históricos.
